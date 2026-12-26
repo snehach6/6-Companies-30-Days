@@ -1,0 +1,12 @@
+sol = Solution()
+
+print(sol.getHint("1807", "7810"))
+print(sol.getHint("1123", "0111"))
+print(sol.getHint("1", "0"))
+print(sol.getHint("1", "1"))
+print(sol.getHint("1122", "2211"))
+print(sol.getHint("1234", "5678"))
+print(sol.getHint("1122", "1222"))
+print(sol.getHint("9876", "6789"))
+print(sol.getHint("0000", "0000"))
+print(sol.getHint("1234", "4321"))
